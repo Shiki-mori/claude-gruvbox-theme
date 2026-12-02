@@ -1,0 +1,5 @@
+{
+  "name": "claude-gruvbox-theme",
+  "owner": { "name": "Shiki-mori" },
+  "plugins": [{ "name": "gruvbox", "source": "./" }]
+}
